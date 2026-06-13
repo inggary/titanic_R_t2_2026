@@ -1,0 +1,12 @@
+name: titanic
+title: titanic
+username: jjm9gc-gary0pimentel
+account: jjm9gc-gary0pimentel
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17504164
+bundleId: 12121977
+url: https://jjm9gc-gary0pimentel.shinyapps.io/titanic/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
